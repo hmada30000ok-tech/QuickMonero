@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Fast · Non-custodial · Open source
+  Fast · Non-custodial · Open source · Community-maintained
 </p>
 
 ## The story behind QuickMonero
